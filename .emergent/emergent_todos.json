@@ -1,0 +1,46 @@
+[
+  {
+    "content": "Phase 1: Install ML deps (torch-cpu, sentence-transformers, chromadb, langfuse)",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 1: Download BGE-M3 + bge-reranker-base models",
+    "status": "in_progress"
+  },
+  {
+    "content": "Phase 1: Run test_core.py POC (embeddings, chroma, reranker, LLM, langfuse) until ALL PASS",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: Get design guidelines from design_agent",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: Backend — modular app/ package (config, rag pipeline, ingestion CSV+PDF, auth RBAC, observability, API routes)",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: Run full data ingestion into ChromaDB (10 CSVs + 3 PDFs + map assets)",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: Frontend — React tourist UI (chat, recommendations, itinerary) + admin dashboard + auth",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: Terminal RAG chat (python -m app.terminal.chat)",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: All user stories covered in development",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: End to End Testing using Testing Agent + fix all issues",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 3: README, .env.example, architecture docs, tests, final validation report",
+    "status": "pending"
+  }
+]
