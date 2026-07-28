@@ -1,75 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 body {
     margin: 0;
-    font-family:
-        -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
-        "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
-        sans-serif;
+    font-family: 'Figtree', ui-sans-serif, system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 }
 
 code {
-    font-family:
-        source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+    font-family: 'IBM Plex Mono', ui-monospace, monospace;
 }
 
 @layer base {
     :root {
-        --background: 0 0% 100%;
-        --foreground: 0 0% 3.9%;
+        --background: 36 33% 98%;
+        --foreground: 222 22% 12%;
         --card: 0 0% 100%;
-        --card-foreground: 0 0% 3.9%;
+        --card-foreground: 222 22% 12%;
         --popover: 0 0% 100%;
-        --popover-foreground: 0 0% 3.9%;
-        --primary: 0 0% 9%;
-        --primary-foreground: 0 0% 98%;
-        --secondary: 0 0% 96.1%;
-        --secondary-foreground: 0 0% 9%;
-        --muted: 0 0% 96.1%;
-        --muted-foreground: 0 0% 45.1%;
-        --accent: 0 0% 96.1%;
-        --accent-foreground: 0 0% 9%;
-        --destructive: 0 84.2% 60.2%;
-        --destructive-foreground: 0 0% 98%;
-        --border: 0 0% 89.8%;
-        --input: 0 0% 89.8%;
-        --ring: 0 0% 3.9%;
-        --chart-1: 12 76% 61%;
-        --chart-2: 173 58% 39%;
-        --chart-3: 197 37% 24%;
-        --chart-4: 43 74% 66%;
-        --chart-5: 27 87% 67%;
-        --radius: 0.5rem;
+        --popover-foreground: 222 22% 12%;
+        --primary: 186 72% 28%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 36 28% 94%;
+        --secondary-foreground: 222 22% 12%;
+        --muted: 36 22% 92%;
+        --muted-foreground: 222 10% 42%;
+        --accent: 28 92% 56%;
+        --accent-foreground: 222 22% 12%;
+        --destructive: 0 72% 52%;
+        --destructive-foreground: 0 0% 100%;
+        --success: 152 52% 34%;
+        --warning: 38 92% 50%;
+        --info: 206 78% 44%;
+        --border: 36 18% 86%;
+        --input: 36 18% 86%;
+        --ring: 186 72% 28%;
+        --chart-1: 186 72% 28%;
+        --chart-2: 28 92% 56%;
+        --chart-3: 206 78% 44%;
+        --chart-4: 152 52% 34%;
+        --chart-5: 222 10% 42%;
+        --radius: 0.75rem;
     }
     .dark {
-        --background: 0 0% 3.9%;
-        --foreground: 0 0% 98%;
-        --card: 0 0% 3.9%;
-        --card-foreground: 0 0% 98%;
-        --popover: 0 0% 3.9%;
-        --popover-foreground: 0 0% 98%;
-        --primary: 0 0% 98%;
-        --primary-foreground: 0 0% 9%;
-        --secondary: 0 0% 14.9%;
-        --secondary-foreground: 0 0% 98%;
-        --muted: 0 0% 14.9%;
-        --muted-foreground: 0 0% 63.9%;
-        --accent: 0 0% 14.9%;
-        --accent-foreground: 0 0% 98%;
-        --destructive: 0 62.8% 30.6%;
+        --background: 222 22% 10%;
+        --foreground: 36 33% 96%;
+        --card: 222 22% 12%;
+        --card-foreground: 36 33% 96%;
+        --popover: 222 22% 12%;
+        --popover-foreground: 36 33% 96%;
+        --primary: 186 70% 45%;
+        --primary-foreground: 222 22% 10%;
+        --secondary: 222 14% 18%;
+        --secondary-foreground: 36 33% 96%;
+        --muted: 222 14% 18%;
+        --muted-foreground: 36 10% 70%;
+        --accent: 28 92% 56%;
+        --accent-foreground: 222 22% 10%;
+        --destructive: 0 62.8% 40%;
         --destructive-foreground: 0 0% 98%;
-        --border: 0 0% 14.9%;
-        --input: 0 0% 14.9%;
-        --ring: 0 0% 83.1%;
-        --chart-1: 220 70% 50%;
-        --chart-2: 160 60% 45%;
-        --chart-3: 30 80% 55%;
-        --chart-4: 280 65% 60%;
-        --chart-5: 340 75% 55%;
+        --border: 222 14% 22%;
+        --input: 222 14% 22%;
+        --ring: 186 70% 45%;
     }
 }
 
@@ -80,13 +76,42 @@ code {
     body {
         @apply bg-background text-foreground;
     }
+    h1, h2, h3, .font-display {
+        font-family: 'Space Grotesk', 'Figtree', sans-serif;
+    }
 }
+
+.font-mono {
+    font-family: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+.hero-gradient {
+    background: linear-gradient(135deg, hsl(36 33% 98%) 0%, hsl(36 28% 94%) 45%, hsl(186 40% 92%) 100%);
+}
+
+.noise-overlay {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");
+}
+
+/* markdown answer readability */
+.answer-prose h1, .answer-prose h2 { font-size: 1.1rem; margin: 0.9em 0 0.4em; font-weight: 600; }
+.answer-prose h3 { font-size: 1rem; margin: 0.8em 0 0.35em; font-weight: 600; }
+.answer-prose p { margin: 0.45em 0; line-height: 1.75; }
+.answer-prose ul, .answer-prose ol { margin: 0.4em 0 0.6em 1.25em; line-height: 1.7; }
+.answer-prose ul { list-style: disc; }
+.answer-prose ol { list-style: decimal; }
+.answer-prose li { margin: 0.2em 0; }
+.answer-prose strong { color: hsl(var(--primary)); font-weight: 600; }
+.answer-prose hr { margin: 0.8em 0; border-color: hsl(var(--border)); }
+.answer-prose blockquote { border-left: 3px solid hsl(var(--accent)); padding-left: 0.8em; color: hsl(var(--muted-foreground)); margin: 0.5em 0; }
+.answer-prose table { border-collapse: collapse; margin: 0.6em 0; font-size: 0.85rem; }
+.answer-prose th, .answer-prose td { border: 1px solid hsl(var(--border)); padding: 4px 10px; }
+.answer-prose code { background: hsl(var(--muted)); padding: 1px 5px; border-radius: 4px; font-size: 0.85em; }
 
 @layer base {
     [data-debug-wrapper="true"] {
         display: contents !important;
     }
-
     [data-debug-wrapper="true"] > * {
         margin-left: inherit;
         margin-right: inherit;

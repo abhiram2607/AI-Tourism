@@ -79,4 +79,12 @@ agenthub/agents/youtube/db
 memory/test_credentials.md
 
 # Mobile development
-android-sdk/
+android-sdk/.env
+*.env
+backend/storage/
+*.tmp
+__pycache__/
+*.pyc
+.pytest_cache/
+frontend/node_modules/.cache/default-development/3.pack
+project_backup.tar.gz
